@@ -72,14 +72,25 @@ ul {
 }
 
 .nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo-img {
+  height: 48px;
+  width: auto;
+}
+
+.nav-logo-text {
   font-family: var(--font-serif);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
   color: var(--burgundy);
   letter-spacing: 0.06em;
 }
 
-.nav-logo span {
+.nav-logo-text span {
   color: var(--blue);
 }
 
@@ -493,6 +504,8 @@ ul {
   border: 0.5px solid var(--border);
   border-radius: 14px;
   padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
 }
 
 .stars {
@@ -507,10 +520,12 @@ ul {
   line-height: 1.7;
   font-style: italic;
   margin-bottom: 1rem;
+  flex: 1;
 }
 
 .t-author {
   display: flex;
+  flex-direction: row;
   align-items: center;
   gap: 10px;
 }
@@ -913,30 +928,4 @@ ul {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-}
-
-/* ================================
-   LOGO
-================================ */
-.nav-logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.nav-logo-img {
-  height: 60px;
-  width: auto;
-}
-
-.nav-logo-text {
-  font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 400;
-  color: var(--burgundy);
-  letter-spacing: 0.06em;
-}
-
-.nav-logo-text span {
-  color: var(--blue);
 }
